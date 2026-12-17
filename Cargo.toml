@@ -1,0 +1,17 @@
+[package]
+name = "agent-tool-drift"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+description = "Detect semantic behavior drift in MCP tools using safe, repeatable probes"
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/yeturis/agent-tool-drift"
+
+[dependencies]
+serde = { version = "=1.0.228", features = ["derive"] }
+serde_json = "=1.0.150"
+
+[profile.release]
+lto = true
+strip = true

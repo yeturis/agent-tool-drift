@@ -1,0 +1,23 @@
+{
+  "server": {
+    "command": "your-mcp-server",
+    "args": ["--stdio"]
+  },
+  "probes": [
+    {
+      "id": "repository-status",
+      "tool": "git_status",
+      "arguments": {
+        "path": "."
+      },
+      "repeat": 3
+    }
+  ],
+  "ignore_paths": [
+    "/request_id",
+    "/items/*/last_checked_at"
+  ],
+  "min_evidence": 3,
+  "max_noise": 0.15,
+  "threshold": 0.2
+}

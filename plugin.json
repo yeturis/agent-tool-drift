@@ -1,0 +1,19 @@
+{
+  "name": "agent-tool-drift",
+  "version": "0.1.0",
+  "description": "Detect semantic MCP tool behavior drift without calling destructive or unclassified tools by default.",
+  "license": "MIT",
+  "binary": "agent-tool-drift",
+  "commands": [
+    {
+      "name": "snapshot",
+      "description": "Capture repeatable, canonical baseline observations",
+      "usage": "agent-tool-drift snapshot --config <config.json> --output <baseline.json> [--sandbox]"
+    },
+    {
+      "name": "check",
+      "description": "Compare current observations with a baseline and report pass, drift, or abstain",
+      "usage": "agent-tool-drift check --config <config.json> --baseline <baseline.json> [--output <report.json>] [--sandbox]"
+    }
+  ]
+}
